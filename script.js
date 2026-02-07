@@ -11,7 +11,7 @@ showImage(index);
 setInterval(()=>{
     index=(index+1)%images.length;
     showImage(index);
-},4000)
+},3000)
 
 const prev=document.getElementById("prev");
 const next=document.getElementById("next");
